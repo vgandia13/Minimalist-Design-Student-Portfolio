@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+tests
+*.json
+*.mjs
+*.properties
+lcov.info
+Dockerfile
+compose.yaml
